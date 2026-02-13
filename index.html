@@ -1,0 +1,299 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ahmed Khater | Portfolio</title>
+  <meta name="description" content="Portfolio of Ahmed Khater – Full Stack Developer & Data Analyst (DEPI)">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="dark">
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav">
+      <div class="brand">Ahmed<span class="accent">.</span></div>
+      <nav>
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="themeToggle" aria-label="Toggle theme">☾</button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero container">
+    <div class="hero-left">
+      <div class="avatar-ring">
+        <img class="avatar" src="assets/profile.jpg" alt="Ahmed Khater profile" />
+      </div>
+    </div>
+    <div class="hero-right">
+      <p class="hello">Hello, I'm</p>
+      <h1><span class="highlight">Ahmed Khater</span></h1>
+      <h2 class="subtitle">Full Stack Developer | Data Analysis (DEPI) | Computer Science | Intelligent System Program</h2>
+      <p class="lead">I am Ahmed Khater, a student interested in technology and self‑development. I enjoy learning new tools and participating in practical projects that help me improve my skill.</p>
+      <div class="hero-actions">
+        <a class="btn" target="_blank" rel="noopener" href="https://1drv.ms/w/c/e8c57befc57d403a/IQBL-lrr5iXQRaaAeWmFllq_AWLrRDlAPFuoKKfV9QUQRck?e=9R8qQR">Download My CV</a>
+        <a class="btn outline" href="#projects">View Projects</a>
+      </div>
+      <div class="stats">
+        <div class="stat">
+          <span class="num">4+</span>
+          <span class="label">Years of Study</span>
+        </div>
+        <div class="stat">
+          <span class="num">50+</span>
+          <span class="label">Projects Completed</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section container">
+    <h3 class="section-title">About Me</h3>
+    <div class="grid-2">
+      <div class="card">
+        <h4>Bio</h4>
+        <p>
+          I'm Ahmed Khater, a passionate technology and data enthusiast who enjoys exploring new tools, solving problems,
+          and turning information into clear, meaningful insights.<br><br>
+          I began my journey by learning the fundamentals of data analysis and technology through hands‑on projects that
+          helped me understand how real‑world problems can be solved using analytical thinking and practical experience.
+          Step by step, I built a solid foundation in Excel, Power Query, Power Pivot, and key statistical concepts.<br><br>
+          Currently, I’m expanding my skills in data science, machine learning, and modern AI tools to understand how data
+          can drive smarter decisions and powerful solutions. I believe in learning by doing, so I continuously work on
+          projects that challenge me, sharpen my skills, and reflect my growth.<br><br>
+          My goal is to become a skilled data and AI specialist capable of creating intelligent, impact‑driven solutions
+          that make technology more helpful, practical, and accessible.
+        </p>
+      </div>
+      <div class="card">
+        <h4>Quick Info</h4>
+        <ul class="list">
+          <li><strong>Based in:</strong> Alexandria, Egypt – Miami</li>
+          <li><strong>Email:</strong> ahmedkhater610@gmail.com</li>
+          <li><strong>Focus:</strong> Full‑stack & Data Analytics</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="section container">
+    <h3 class="section-title">Education</h3>
+    <div class="card">
+      <h4>Academic Background</h4>
+      <ul class="list">
+        <li>
+          <strong>Alexandria University – Faculty of Computer and Data Science</strong><br>
+          Bachelor of Science in Data Science<br>
+          <em>Oct 2024 – Present</em><br>
+          Expected Graduation: 2028<br><br>
+          <strong>Major:</strong> Computer Science<br>
+          <strong>Minor:</strong> Intelligent Systems
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section container">
+    <h3 class="section-title">Projects</h3>
+    <div class="projects-grid">
+      <!-- Project 1 -->
+      <article class="project-card">
+        <img class="project-thumb" src="assets/projects/p1.png" alt="Student Grades Report System screenshot" />
+        <div class="project-body">
+          <h4>Student Grades Report System</h4>
+          <p class="project-desc">A Java-based application that displays a student's academic information, including courses, codes, and grades, while calculating the overall average grade (cGPA). The system provides a clean interface for viewing all details in a structured report format.</p>
+          <ul class="bullets">
+            <li>Displays student name, ID, academic level, and enrolled courses.</li>
+            <li>Shows each course with its code and grade.</li>
+            <li>Automatically calculates the average grade (cGPA).</li>
+            <li>Built using OOP principles such as inheritance and abstraction.</li>
+            <li>Simple user interface to present all data clearly.</li>
+          </ul>
+          <div class="tags">
+            <span>Java</span><span>Swing GUI</span><span>OOP</span>
+          </div>
+          <div class="links">
+            <a href="#" target="_blank" rel="noopener">GitHub</a>
+            <a href="#" target="_blank" rel="noopener">Demo</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="project-card">
+        <img class="project-thumb" src="assets/projects/p2.png" alt="Sudoku Puzzle Generator & Solver screenshot" />
+        <div class="project-body">
+          <h4>Sudoku Puzzle Generator &amp; Solver</h4>
+          <p class="project-desc">A Python-based Sudoku app that generates valid randomized boards and solves them while enforcing constraint rules across rows, columns, and 3×3 blocks. It includes a GUI for interacting with puzzles and validating solutions.</p>
+          <ul class="bullets">
+            <li>Generates Sudoku puzzles with valid placements using strict constraint rules.</li>
+            <li>Prevents duplicates in rows, columns, and 3×3 sub‑grids via logical and algorithmic checks.</li>
+            <li>Implements backtracking with AC‑3 and forward‑checking for efficient solving.</li>
+            <li>Provides a graphical interface to input numbers and switch difficulty modes.</li>
+            <li>Supports auto‑solve to display complete solutions for generated boards.</li>
+          </ul>
+          <div class="tags">
+            <span>Python</span><span>Tkinter</span><span>Backtracking</span><span>AC‑3</span><span>Forward Checking</span><span>Constraint Solving</span>
+          </div>
+          <div class="links">
+            <a href="#" target="_blank" rel="noopener">GitHub</a>
+            <a href="#" target="_blank" rel="noopener">Demo</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="project-card">
+        <img class="project-thumb" src="assets/projects/p3.png" alt="Sales Performance Dashboard screenshot" />
+        <div class="project-body">
+          <h4>Sales Performance Dashboard</h4>
+          <p class="project-desc">An interactive Excel dashboard that analyzes and visualizes company sales data, including revenue, profit, employee performance, and regional distribution. The dashboard delivers dynamic insights using KPIs and charts to support data-driven decisions.</p>
+          <ul class="bullets">
+            <li>Tracks key KPIs such as Total Sales, Total Profit, Units Sold, and Profit Margin.</li>
+            <li>Displays employee details including names, IDs, and geographic locations.</li>
+            <li>Visualizes sales and profit trends using dynamic line and bar charts.</li>
+            <li>Includes cumulative charts and a world map to highlight regional sales performance.</li>
+            <li>Built using Excel formulas, PivotTables, PivotCharts, and slicers for real-time interactivity.</li>
+          </ul>
+          <div class="tags">
+            <span>Excel</span><span>PivotTables</span><span>PivotCharts</span><span>Data Visualization</span><span>Slicers</span><span>SUM/IF/LOOKUP</span>
+          </div>
+          <div class="links">
+            <a href="#" target="_blank" rel="noopener">GitHub</a>
+            <a href="#" target="_blank" rel="noopener">Demo</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section container">
+    <h3 class="section-title">Skills</h3>
+
+    <h4>Data Analysis &amp; BI</h4>
+    <div class="tags big">
+      <span>Data Analyst – DEPI</span>
+      <span>Regression (OLS)</span>
+      <span>Statistical Modeling</span>
+      <span>Dashboards</span>
+      <span>Excel</span>
+      <span>Power Query</span>
+      <span>Power Pivot</span>
+    </div>
+
+    <h4>Economics &amp; Market Analysis</h4>
+    <div class="tags big">
+      <span>Market Research</span>
+      <span>Competition Law Basics</span>
+      <span>Economic Evaluation</span>
+    </div>
+
+    <h4>Business &amp; Finance Knowledge</h4>
+    <div class="tags big">
+      <span>Entrepreneurship</span>
+      <span>Banking Basics</span>
+      <span>Financial Services</span>
+    </div>
+
+    <h4>Technical Skills</h4>
+    <div class="tags big">
+      <span>Excel</span>
+      <span>Power Query</span>
+      <span>Power Pivot</span>
+      <span>Microsoft Office</span>
+    </div>
+
+    <h4>Soft Skills</h4>
+    <div class="tags big">
+      <span>Communication</span>
+      <span>Teamwork</span>
+      <span>Leadership</span>
+      <span>Problem Solving</span>
+      <span>Time Management</span>
+      <span>Fast Learner</span>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="section container">
+    <h3 class="section-title">Experience</h3>
+    <div class="timeline">
+      <div class="timeline-item card">
+        <div class="ti-header">
+          <div>
+            <h4>Web Development Trainee</h4>
+            <p>Coursera – Web Development Workshop</p>
+          </div>
+          <span class="time">Jan 2026 – Present</span>
+        </div>
+        <ul class="bullets">
+          <li>Learned the foundations of front‑end and back‑end development.</li>
+          <li>Gained hands-on experience building basic interactive web pages.</li>
+        </ul>
+      </div>
+      <div class="timeline-item card">
+        <div class="ti-header">
+          <div>
+            <h4>Data Analysis Intern</h4>
+            <p>Digital Egypt Pioneers Initiative (DEPI)</p>
+          </div>
+          <span class="time">Nov 2025 – Present</span>
+        </div>
+        <ul class="bullets">
+          <li>Performed data analysis and built interactive dashboards.</li>
+          <li>Used Power Query &amp; Power Pivot for data cleaning and modeling.</li>
+          <li>Interpreted business insights to support decision‑making.</li>
+        </ul>
+      </div>
+      <div class="timeline-item card">
+        <div class="ti-header">
+          <div>
+            <h4>AI &amp; Machine Learning Trainee</h4>
+            <p>Udemy – Introduction to Artificial Intelligence</p>
+          </div>
+          <span class="time">Nov 2024</span>
+        </div>
+        <ul class="bullets">
+          <li>Learned foundational AI concepts and machine learning techniques.</li>
+          <li>Gained understanding of data processing and model basics.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section container">
+    <h3 class="section-title">Contact</h3>
+    <div class="card contact-card">
+      <p>If you’d like to collaborate, discuss opportunities, or request any of my projects, feel free to reach out anytime.</p>
+      <div class="links-row">
+        <a href="tel:+201069056813" class="btn">📞 Phone</a>
+        <a href="mailto:ahmedkhater610@gmail.com" class="btn">📧 Email</a>
+        <a href="https://www.linkedin.com/in/ahmed-mohamed-ahmed-khater?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener" class="btn outline">LinkedIn</a>
+      </div>
+      <p class="location">📍 Alexandria, Egypt – Miami</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container small">© <span id="year"></span> Ahmed Khater. All rights reserved.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
